@@ -2,15 +2,15 @@
   "shows": [
     {
       "id": "series_1",
-      "title": "The Man with the Bag",
-      "description": "Όταν ένα ξωτικό που έχει πάρει τον κακό δρόμο κλέβει τον κόκκινο σάκο του Αϊ-Βασίλη, τα Χριστούγεννα ξαφνικά κινδυνεύουν. Έτσι, ο Αϊ-Βασίλης στρατολογεί έναν κλέφτη από τη "Λίστα των Άτακτων". Εκείνος συγκεντρώνει σε χρόνο ρεκόρ μια ομάδα από ιδιόρρυθμους απόκληρους με... εγκληματικά ταλέντα. Με λίγη βοήθεια από ξωτικά και ταράνδους, θα επιχειρήσουν την πιο απίθανη ληστεία της ζωής τους.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/1hZzXccA1Z1TCSzc0lYhuTp53IW.jpg",
+      "title": "Пригоди Зайчика",
+      "description": "Серіал з кількома серіями.",
+      "posterUrl": "https://picsum.photos/seed/bunny/400/600",
       "episodes": [
         {
           "id": "ep_1_1",
           "season": 1,
           "title": "Серія 1. Весела галявина",
-          "videoUrl": "https://sw.nuyhtiukmijvcjuhb.site/hls_sec/2015/tt16995302.mp4/master.m3u8"
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
         }
       ]
     }
