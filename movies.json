@@ -10,7 +10,35 @@
           "id": "mov_1_full",
           "season": 1,
           "title": "Фільм",
-          "videoUrl": "https://cdn.nuyhtiukmijvcjuhb.site/hls_sec/Blade_Runner_2099_2026/1x01.mp4/master.m3u8"
+          "embedUrl": "https://coverapi.store/embed/tt16995302/"
+        }
+      ]
+    },
+    {
+      "id": "movie_2",
+      "title": "Fairytale",
+      "description": "Повнометражний мультфільм без реклами.",
+      "posterUrl": "https://picsum.photos/seed/movie1/400/600",
+      "episodes": [
+        {
+          "id": "mov_1_full",
+          "season": 1,
+          "title": "Фільм",
+          "videoUrl": "https://pub-61242ab0f5e9408fb64adad4af5a96da.r2.dev/%CE%9F%20%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%BA%CF%8C%CF%82%20%CF%84%CE%B7%CF%82%20%CF%80%CF%8C%CE%BB%CE%B7%CF%82%20%CE%BA%CE%B1%CE%B9%20%CE%BF%20%CF%80%CE%BF%CE%BD%CF%84%CE%B9%CE%BA%CF%8C%CF%82%20%CF%84%CE%B7%CF%82%20%CE%B5%CE%BE%CE%BF%CF%87%CE%AE%CF%82.mp4"
+        }
+      ]
+    },
+    {
+      "id": "movie_2",
+      "title": "Fairytale",
+      "description": "Повнометражний мультфільм без реклами.",
+      "posterUrl": "https://picsum.photos/seed/movie1/400/600",
+      "episodes": [
+        {
+          "id": "mov_1_full",
+          "season": 1,
+          "title": "Фільм",
+          "videoUrl": "https://sw.nuyhtiukmijvcjuhb.site/hls_sec/2015/tt16995302.mp4/master.m3u8"
         }
       ]
     }
