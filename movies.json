@@ -16,6 +16,20 @@
     },
     {
       "id": "movie_2",
+      "title": "Bluey & Bingo: Ανοίγουμε Παγωτατζίδικο! Μαθαίνω με την Βικτωρία & την Ίριδα",
+      "description": "Bluey & Bingo: Ανοίγουμε Παγωτατζίδικο! Μαθαίνω με την Βικτωρία & την Ίριδα",
+      "posterUrl": "https://picsum.photos/seed/movie1/400/600",
+      "episodes": [
+        {
+          "id": "mov_1_full",
+          "season": 1,
+          "title": "Фільм",
+          "embedUrl": "https://www.youtube.com/embed/afCcVYNWPXw?si=rE659-3vI_mK4WyE"
+        }
+      ]
+    },
+    {
+      "id": "movie_3",
       "title": "Fairytale",
       "description": "Повнометражний мультфільм без реклами.",
       "posterUrl": "https://picsum.photos/seed/movie1/400/600",
@@ -29,7 +43,7 @@
       ]
     },
     {
-      "id": "movie_2",
+      "id": "movie_4",
       "title": "Fairytale",
       "description": "Повнометражний мультфільм без реклами.",
       "posterUrl": "https://picsum.photos/seed/movie1/400/600",
